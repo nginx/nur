@@ -9,28 +9,28 @@ system ? builtins.currentSystem
 }:
 let
   shaMap = {
-    i686-linux       = "0k3zjzd6x60ip5ih1mabgnz6z5ycxmc5d45r86wnx8jra9sg13x5";
-    x86_64-linux     = "07b4j9pwcdfmh721v4qyngzbrnjavwwfs2jdaihd6z5mdpmd239s";
-    armv6l-linux     = "0wjpw7079mmpw1a7ln1spf1mzs2qrs20c4a6maaz8xb7xfyfcgix";
-    armv7l-linux     = "1b1kw3ribm575g1vjlw67nc7p7bgmyjb2fbiynlmhanhsyz3v3bd";
-    aarch64-linux    = "0fzj5xsd29dr5gp180rclxnf9zszlz0mkiq45syq7550pgssbcd0";
-    x86_64-darwin    = "08akxylqmfajybdl0xngn286ffivzghiqx8kfc9mq4xdziz2ykg8";
-    aarch64-darwin   = "0g3azinm96hk4vddrmqmrcig39b0hxr8p0dpajag0xbqdb9hc4bq";
+    i686-linux       = "1qiqjxiij3hy24rvykcfjv6d7afny2p2iqj7s72w13zqcnv8b5q5";
+    x86_64-linux     = "0323sj6j4a03kcz3vh55a4bby4azfrixggv1sa24j36c0hcb7a4k";
+    armv6l-linux     = "0z4n0za4fp4shl5ixj7shls15j84bx426srv0nb9r3z31xhry1mi";
+    armv7l-linux     = "0msbblkpslisiy7yvfga1rh4bqwpcs1xgdfh11xfjlnwdr6s0a53";
+    aarch64-linux    = "0z1dg6x1c87inpz4sgrbj53nzqmw1gl5yv4ianvhx8bbsp8a2k4s";
+    x86_64-darwin    = "0wfm8xjj2rbadxyj5fwwdlibwysjrp9y2cdz7sqv79w4is362s5d";
+    aarch64-darwin   = "02yvpn95ynkclsgqqjv5kasw6q40cmkkqyjjjvy4qi3baadhqh9j";
   };
 
   urlMap = {
-    i686-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_linux_386.tar.gz";
-    x86_64-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_linux_amd64.tar.gz";
-    armv6l-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_linux_armv6.tar.gz";
-    armv7l-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_linux_armv7.tar.gz";
-    aarch64-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_linux_arm64.tar.gz";
-    x86_64-darwin = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_darwin_amd64.tar.gz";
-    aarch64-darwin = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.3/nginx-prometheus-exporter_1.5.3_darwin_arm64.tar.gz";
+    i686-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_linux_386.tar.gz";
+    x86_64-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_linux_amd64.tar.gz";
+    armv6l-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_linux_armv6.tar.gz";
+    armv7l-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_linux_armv7.tar.gz";
+    aarch64-linux = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_linux_arm64.tar.gz";
+    x86_64-darwin = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_darwin_amd64.tar.gz";
+    aarch64-darwin = "https://github.com/nginx/nginx-prometheus-exporter/releases/download/v1.5.4/nginx-prometheus-exporter_1.5.4_darwin_arm64.tar.gz";
   };
 in
 stdenvNoCC.mkDerivation {
   pname = "nginx-prometheus-exporter";
-  version = "1.5.3";
+  version = "1.5.4";
   src = fetchurl {
     url = urlMap.${system};
     sha256 = shaMap.${system};
